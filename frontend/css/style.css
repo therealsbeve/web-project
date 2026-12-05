@@ -171,3 +171,22 @@ form button:hover {
 .status-message.success {
   color: #1a7a31;
 }
+
+/* ---------- Mobile layout ---------- */
+@media (max-width: 600px) {
+  nav.navbar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  nav.navbar .brand {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .booking-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
